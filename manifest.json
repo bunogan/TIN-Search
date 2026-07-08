@@ -1,0 +1,25 @@
+{
+  "name": "TIN অডিট সিলেকশন সার্চ",
+  "short_name": "TIN সার্চ",
+  "description": "NBR অডিট সিলেকশন তালিকায় TIN নম্বর সার্চ (মূল্যায়ন বর্ষ ২০২৩-২০২৪)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6ec",
+  "theme_color": "#5c1a1a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
