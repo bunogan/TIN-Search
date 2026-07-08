@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tin-search-v2';
+const CACHE_NAME = 'tin-search-v3';
 const urlsToCache = [
   './',
   './index.html',
