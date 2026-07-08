@@ -507,7 +507,15 @@ async function shareOrCopy(shareData, copyText, copiedMsg){
   }
 }
 
+// ---------- Share counter (public, anonymous — counts button clicks only) ----------
+const SHARE_COUNTER_NS = 'mahbub-architect-apps';
+const SHARE_COUNTER_KEY = 'tin-search';
+function bumpShareCounter(){
+  fetch(`https://api.countapi.xyz/hit/${SHARE_COUNTER_NS}/${SHARE_COUNTER_KEY}`).catch(()=>{});
+}
+
 document.getElementById('shareAppBtn').addEventListener('click', ()=>{
+  bumpShareCounter();
   const url = window.location.href.split('#')[0];
   shareOrCopy(
     { title: 'TIN অডিট সিলেকশন সার্চ', text: 'NBR অডিট সিলেকশন তালিকায় আপনার TIN আছে কিনা যাচাই করুন — মূল্যায়ন বর্ষ ২০২৩-২০২৪', url },
@@ -517,6 +525,7 @@ document.getElementById('shareAppBtn').addEventListener('click', ()=>{
 });
 
 document.getElementById('shareAppWaBtn').addEventListener('click', ()=>{
+  bumpShareCounter();
   const url = window.location.href.split('#')[0];
   const text = `NBR অডিট সিলেকশন তালিকায় আপনার TIN আছে কিনা যাচাই করুন — মূল্যায়ন বর্ষ ২০২৩-২০২৪\n${url}`;
   window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
@@ -524,6 +533,7 @@ document.getElementById('shareAppWaBtn').addEventListener('click', ()=>{
 
 shareResultBtn.addEventListener('click', ()=>{
   if(!currentFoundRec) return;
+  bumpShareCounter();
   const [sl, tin, zone, circle] = currentFoundRec;
   const text = `TIN ${tin} — NBR অডিট সিলেকশন তালিকায় পাওয়া গেছে।\nজোন: ${zone}\nসার্কেল: ${circle}\nসাবমিশন টাইপ: Individual\nমূল্যায়ন বর্ষ: 2023-2024`;
   shareOrCopy(
@@ -535,6 +545,7 @@ shareResultBtn.addEventListener('click', ()=>{
 
 document.getElementById('shareResultWaBtn').addEventListener('click', ()=>{
   if(!currentFoundRec) return;
+  bumpShareCounter();
   const [sl, tin, zone, circle] = currentFoundRec;
   const text = `TIN ${tin} — NBR অডিট সিলেকশন তালিকায় পাওয়া গেছে।\nজোন: ${zone}\nসার্কেল: ${circle}\nসাবমিশন টাইপ: Individual\nমূল্যায়ন বর্ষ: 2023-2024`;
   window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
