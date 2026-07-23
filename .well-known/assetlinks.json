@@ -3,6 +3,9 @@
       "target": {
         "namespace": "android_app",
         "package_name": "com.bunogan.tinauditsearch",
-        "sha256_cert_fingerprints": ["DA:AF:B0:B5:0A:CB:56:D2:AA:D5:C1:4D:91:01:B5:11:BD:66:60:57:63:10:C8:EE:8A:43:16:6B:86:2A:6A:74"]
+        "sha256_cert_fingerprints": [
+          "DA:AF:B0:B5:0A:CB:56:D2:AA:D5:C1:4D:91:01:B5:11:BD:66:60:57:63:10:C8:EE:8A:43:16:6B:86:2A:6A:74",
+          "82:A5:6F:43:DB:6C:A2:FC:6A:42:3C:E9:A9:91:04:A6:DA:B1:BE:46:0E:A9:FD:F5:D8:85:5D:37:34:87:5D:1C"
+        ]
       }
     }]
